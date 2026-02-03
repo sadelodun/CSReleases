@@ -1,0 +1,7 @@
+{
+  "version": "1.2.1",
+  "url": "https://github.com/sadelodun/CommitSmithReleases/releases/download/v1.2.1/commitsmith.exe",
+  "force_update": false,
+  "reason": "",
+  "changelog": "New Features:\n- Added auto-update functionality\n- Improved error handling in commit agent\n- Enhanced privacy controls\n\nBug Fixes:\n- Fixed Windows path handling\n- Resolved rate limiting issues"
+}
